@@ -9,7 +9,7 @@ export default function Navbar() {
       initial={{ opacity: 0, y: -25 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8 }}
-      className="flex items-center justify-between py-6"
+      className="flex items-center justify-between py-6 sticky top-0 z-50 bg-[#fff7ed]/95 backdrop-blur-sm"
     >
       <a href="#home" className="text-3xl font-bold tracking-tight">
         Ayushi<span className="text-orange-600">.</span>
